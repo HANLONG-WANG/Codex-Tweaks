@@ -1,0 +1,20 @@
+{
+  "name": "codex-tweaks-local",
+  "interface": {
+    "displayName": "Codex Tweaks Local"
+  },
+  "plugins": [
+    {
+      "name": "codex-tweaks",
+      "source": {
+        "source": "local",
+        "path": "./plugins/codex-tweaks"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+[tool.unittest]
+start-directory = "tests"
+pattern = "test_*.py"
+
+[tool.codex-tweaks]
+python-requires = ">=3.10"
+runtime-dependencies = []

@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "mode": "observe",
+  "logging": {
+    "enabled": true,
+    "capture_raw": false,
+    "capture_transcript": false,
+    "include_cwd": true,
+    "max_string_chars": 8192,
+    "max_event_bytes": 65536,
+    "daily_rotation": true,
+    "retention_days": 14
+  },
+  "redaction": {
+    "enabled": true,
+    "replacement": "[REDACTED]",
+    "redact_key_names": [
+      "authorization",
+      "api_key",
+      "apikey",
+      "access_token",
+      "refresh_token",
+      "password",
+      "passwd",
+      "secret",
+      "client_secret",
+      "cookie",
+      "set-cookie"
+    ]
+  },
+  "safety": {
+    "fail_open": true,
+    "allow_project_config": false,
+    "allow_network": false,
+    "allow_subprocess": false
+  },
+  "features": {
+    "policy_engine": false,
+    "context_provider": false,
+    "tool_rewriter": false,
+    "approval_handler": false,
+    "continuation_validator": false
+  }
+}

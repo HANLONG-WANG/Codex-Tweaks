@@ -1,0 +1,8 @@
+{
+  "session_id": "session-001",
+  "transcript_path": null,
+  "cwd": "/tmp/project",
+  "hook_event_name": "FutureLifecycleEvent",
+  "model": "test-model",
+  "future_payload": {"unknown": "preserved"}
+}

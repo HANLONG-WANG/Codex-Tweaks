@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.invalid/codex-tweaks/event-envelope.schema.json",
+  "title": "Codex Tweaks event envelope",
+  "type": "object",
+  "required": ["schema_version", "record_id", "recorded_at", "plugin", "event", "input", "processing", "output"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "record_id": {"type": "string", "format": "uuid"},
+    "recorded_at": {"type": "string", "format": "date-time"},
+    "plugin": {
+      "type": "object",
+      "required": ["name", "version"],
+      "properties": {
+        "name": {"const": "codex-tweaks"},
+        "version": {"type": "string"}
+      },
+      "additionalProperties": true
+    },
+    "runtime": {"type": "object", "additionalProperties": true},
+    "event": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {"name": {"type": "string"}},
+      "additionalProperties": true
+    },
+    "input": {"type": "object", "additionalProperties": true},
+    "processing": {"type": "object", "additionalProperties": true},
+    "output": {"type": "object", "additionalProperties": true}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,16 @@
+{
+  "name": "codex-tweaks",
+  "version": "0.1.0",
+  "description": "Observe and extend Codex lifecycle hooks through one deterministic dispatcher.",
+  "license": "MIT",
+  "keywords": ["codex", "hooks", "lifecycle", "observability"],
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Codex Tweaks",
+    "shortDescription": "Codex lifecycle hook dispatcher and probe",
+    "longDescription": "Captures Codex lifecycle events locally and provides a deterministic framework for future policies, context injection, tool rewriting, approval handling, and continuation validation.",
+    "developerName": "Local Developer",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"]
+  }
+}

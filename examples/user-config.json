@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "mode": "observe",
+  "logging": {
+    "capture_raw": false,
+    "retention_days": 14
+  }
+}

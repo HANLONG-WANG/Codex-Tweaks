@@ -1,0 +1,9 @@
+{
+  "session_id": "session-001",
+  "transcript_path": null,
+  "cwd": "/tmp/project",
+  "hook_event_name": "PreCompact",
+  "model": "test-model",
+  "turn_id": "turn-001",
+  "trigger": "manual"
+}

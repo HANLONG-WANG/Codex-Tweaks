@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.invalid/codex-tweaks/plugin-config.schema.json",
+  "title": "Codex Tweaks plugin configuration",
+  "type": "object",
+  "properties": {
+    "schema_version": {"const": 1},
+    "mode": {"const": "observe"},
+    "logging": {
+      "type": "object",
+      "properties": {
+        "enabled": {"type": "boolean"},
+        "capture_raw": {"type": "boolean"},
+        "capture_transcript": {"const": false},
+        "include_cwd": {"type": "boolean"},
+        "max_string_chars": {"type": "integer", "minimum": 64},
+        "max_event_bytes": {"type": "integer", "minimum": 2048},
+        "daily_rotation": {"type": "boolean"},
+        "retention_days": {"type": "integer", "minimum": 0}
+      },
+      "additionalProperties": true
+    },
+    "redaction": {"type": "object", "additionalProperties": true},
+    "safety": {"type": "object", "additionalProperties": true},
+    "features": {"type": "object", "additionalProperties": true}
+  },
+  "additionalProperties": true
+}

@@ -1,0 +1,14 @@
+{
+  "session_id": "session-001",
+  "transcript_path": null,
+  "cwd": "/tmp/project",
+  "hook_event_name": "SubagentStop",
+  "model": "test-model",
+  "turn_id": "turn-001",
+  "permission_mode": "default",
+  "agent_id": "agent-001",
+  "agent_type": "worker",
+  "agent_transcript_path": "/tmp/agent.jsonl",
+  "stop_hook_active": false,
+  "last_assistant_message": "Subagent work is complete."
+}

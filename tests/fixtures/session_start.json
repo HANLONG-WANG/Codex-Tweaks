@@ -1,0 +1,10 @@
+{
+  "session_id": "session-001",
+  "transcript_path": "/tmp/transcript.jsonl",
+  "cwd": "/tmp/project",
+  "hook_event_name": "SessionStart",
+  "model": "test-model",
+  "permission_mode": "default",
+  "source": "startup",
+  "future_field": {"kept": true}
+}

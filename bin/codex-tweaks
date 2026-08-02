@@ -1,0 +1,8 @@
+#!/usr/bin/env sh
+set -eu
+
+PLUGIN_ROOT_RESOLVED="${PLUGIN_ROOT:-$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)}"
+export PLUGIN_ROOT="$PLUGIN_ROOT_RESOLVED"
+export PYTHONDONTWRITEBYTECODE=1
+
+exec python3 "$PLUGIN_ROOT_RESOLVED/src/codex_tweaks/main.py"

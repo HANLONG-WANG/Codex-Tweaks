@@ -1,0 +1,11 @@
+{
+  "session_id": "session-001",
+  "transcript_path": null,
+  "cwd": "/tmp/project",
+  "hook_event_name": "PermissionRequest",
+  "model": "test-model",
+  "turn_id": "turn-001",
+  "permission_mode": "default",
+  "tool_name": "Bash",
+  "tool_input": {"command": "example-command", "description": "Needs approval"}
+}

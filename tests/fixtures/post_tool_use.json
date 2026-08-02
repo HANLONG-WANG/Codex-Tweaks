@@ -1,0 +1,13 @@
+{
+  "session_id": "session-001",
+  "transcript_path": null,
+  "cwd": "/tmp/project",
+  "hook_event_name": "PostToolUse",
+  "model": "test-model",
+  "turn_id": "turn-001",
+  "permission_mode": "default",
+  "tool_name": "Bash",
+  "tool_use_id": "tool-001",
+  "tool_input": {"command": "printf ok"},
+  "tool_response": {"output": "ok", "exit_code": 0}
+}

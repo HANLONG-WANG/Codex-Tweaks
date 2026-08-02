@@ -1,0 +1,11 @@
+{
+  "session_id": "session-001",
+  "transcript_path": null,
+  "cwd": "/tmp/project",
+  "hook_event_name": "Stop",
+  "model": "test-model",
+  "turn_id": "turn-001",
+  "permission_mode": "default",
+  "stop_hook_active": false,
+  "last_assistant_message": "Work is complete."
+}
